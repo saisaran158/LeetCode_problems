@@ -5,11 +5,7 @@ struct Node{
     bool contains(char ch){
         return Links[ch - 'a'] != NULL;
     }
-
-    void put(char ch, Node* node){
-        Links[ch - 'a'] = node;
-    }
-
+    
     Node* get(char ch){
         return Links[ch - 'a'];
     }
@@ -21,7 +17,14 @@ struct Node{
     bool getEnd(){
         return flag;
     }
+
+    void put(char ch, Node* node){
+        Links[ch -'a'] = node;
+    }
+
+
 };
+
 class Trie {
 Node* root;
 public:
