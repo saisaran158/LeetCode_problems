@@ -11,6 +11,9 @@ public:
             if(mp[r] == 1){
                 ans += recursion(j + 1, n, s, mp, dp);
             }
+            else{
+                break;
+            }
         }
         return dp[i]= ans;
 
