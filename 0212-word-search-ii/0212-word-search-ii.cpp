@@ -60,8 +60,8 @@ public:
         vector<vector<int>> vis(m, vector<int>(n, 0));
         string temp = "";
         for(int i = 0; i < m; i++){
-            Node* curr = root;
             for(int j = 0; j < n; j++){
+                Node* curr = root;
                 if(curr -> contains(board[i][j])){
                     temp += board[i][j];
                     dfs(i, j, res, curr -> get(board[i][j]), temp, board, vis);
