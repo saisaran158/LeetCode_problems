@@ -1,8 +1,8 @@
 class Solution {
 public:
     vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
-        map<int, int>Indmp;
-        map<int, int>Elemp;
+        unordered_map<int, int>Indmp;
+        unordered_map<int, int>Elemp;
         for(int i = 0; i < nums.size(); i++){
             Indmp[nums[i]] = i;
             Elemp[i] = nums[i];
@@ -13,8 +13,8 @@ public:
             Indmp[operations[i][1]] = ind;
         }
         vector<int> res;
-        for(auto x : Elemp){
-            res.push_back(x.second);
+        for(int i = 0; i < nums.size(); i++){
+            res.push_back(Elemp[i]);
         }
         return res;
     }
