@@ -24,11 +24,11 @@ public:
         if(ulu == ulv) return false;
         if(size[ulu] < size[ulv]){
             size[ulv] += size[ulu];
-            parent[ulv] = ulu;
+            parent[ulu] = ulv;
         }
         else{
             size[ulu] += size[ulv];
-            parent[ulu] = ulv;
+            parent[ulv] = ulu;
         }
         return true;
     }
