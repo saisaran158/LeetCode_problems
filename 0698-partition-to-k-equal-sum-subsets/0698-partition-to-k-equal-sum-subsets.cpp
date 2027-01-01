@@ -29,8 +29,8 @@ public:
         int tar = total / k;
         vector<int> mahi(k, 0);
         int n = nums.size();
-        sort(nums.rbegin(), nums.rend());
-        if (nums[0] > tar) return false;
+        // sort(nums.rbegin(), nums.rend());
+        // if (nums[0] > tar) return false;
         return rec(0, n, nums, k, k, mahi, tar);
     }
 };
